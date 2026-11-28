@@ -7,8 +7,8 @@ public:
                 for(int j=i;j<n-1;j++){
                     nums[j]=nums[j+1];
                 }
-                n--;
-                i--;
+               n--;
+               i--;
             }
         }
         return n;
