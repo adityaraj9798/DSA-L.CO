@@ -137,6 +137,7 @@
 | [3397-find-the-integer-added-to-array-i](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3397-find-the-integer-added-to-array-i) |
 | [3605-construct-the-minimum-bitwise-array-i](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3605-construct-the-minimum-bitwise-array-i) |
 | [3621-minimum-operations-to-make-array-values-equal-to-k](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3621-minimum-operations-to-make-array-values-equal-to-k) |
+| [3651-transformed-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3651-transformed-array) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3702-maximum-subarray-with-equal-products) |
 | [3778-transform-array-by-parity](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3778-transform-array-by-parity) |
 | [3799-unique-3-digit-even-numbers](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3799-unique-3-digit-even-numbers) |
@@ -181,6 +182,7 @@
 | [2361-calculate-digit-sum-of-a-string](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2551-apply-operations-to-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2551-apply-operations-to-an-array) |
 | [3625-stone-removal-game](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3625-stone-removal-game) |
+| [3651-transformed-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3651-transformed-array) |
 | [3811-reverse-degree-of-a-string](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3811-reverse-degree-of-a-string) |
 | [4299-concatenate-array-with-reverse](https://github.com/adityaraj9798/DSA-L.CO/tree/master/4299-concatenate-array-with-reverse) |
 ## Matrix
