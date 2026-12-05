@@ -33,6 +33,7 @@
 | [0396-rotate-function](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0396-rotate-function) |
 | [0441-arranging-coins](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0441-arranging-coins) |
 | [0866-rectangle-overlap](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0866-rectangle-overlap) |
+| [1307-ugly-number-iii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1307-ugly-number-iii) |
 | [1501-circle-and-rectangle-overlapping](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1501-circle-and-rectangle-overlapping) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2748-calculate-delayed-arrival-time](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2748-calculate-delayed-arrival-time) |
@@ -46,6 +47,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1307-ugly-number-iii) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2903-insert-greatest-common-divisors-in-linked-list](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2903-insert-greatest-common-divisors-in-linked-list) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3702-maximum-subarray-with-equal-products) |
@@ -205,6 +207,7 @@
 | [0268-missing-number](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0441-arranging-coins) |
 | [1046-max-consecutive-ones-iii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1046-max-consecutive-ones-iii) |
+| [1307-ugly-number-iii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1307-ugly-number-iii) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2718-minimum-operations-to-make-all-array-elements-equal](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2718-minimum-operations-to-make-all-array-elements-equal) |
 ## Bit Manipulation
@@ -309,6 +312,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1307-ugly-number-iii) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2324-find-triangular-sum-of-an-array) |
 ## Counting Sort
 |  |
@@ -335,4 +339,20 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0496-next-greater-element-i) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1307-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1307-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1307-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1307-ugly-number-iii) |
 <!---LeetCode Topics End-->
