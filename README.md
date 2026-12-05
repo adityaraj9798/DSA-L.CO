@@ -28,6 +28,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0268-missing-number) |
 | [0396-rotate-function](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0396-rotate-function) |
 | [0441-arranging-coins](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0441-arranging-coins) |
