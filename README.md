@@ -256,6 +256,7 @@
 | [0917-boats-to-save-people](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0917-boats-to-save-people) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1346-maximize-the-topmost-element-after-k-moves](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1346-maximize-the-topmost-element-after-k-moves) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Timsort
 |  |
 | ------- |
@@ -266,6 +267,7 @@
 | [0396-rotate-function](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0396-rotate-function) |
 | [0413-arithmetic-slices](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0413-arithmetic-slices) |
 | [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1586-longest-subarray-of-1s-after-deleting-one-element) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -281,6 +283,7 @@
 | [0443-string-compression](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0443-string-compression) |
 | [0886-score-of-parentheses](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0886-score-of-parentheses) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0957-minimum-add-to-make-parentheses-valid) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [3811-reverse-degree-of-a-string](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3811-reverse-degree-of-a-string) |
