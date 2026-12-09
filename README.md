@@ -132,6 +132,7 @@
 | [2324-find-triangular-sum-of-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2551-apply-operations-to-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2551-apply-operations-to-an-array) |
 | [2718-minimum-operations-to-make-all-array-elements-equal](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2718-minimum-operations-to-make-all-array-elements-equal) |
+| [2766-find-the-prefix-common-array-of-two-arrays](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2766-find-the-prefix-common-array-of-two-arrays) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2844-sum-of-squares-of-special-elements) |
 | [3045-minimum-right-shifts-to-sort-the-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3045-minimum-right-shifts-to-sort-the-array) |
 | [3152-maximum-value-of-an-ordered-triplet-ii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3152-maximum-value-of-an-ordered-triplet-ii) |
@@ -166,6 +167,7 @@
 | [1392-find-the-difference-of-two-arrays](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1392-find-the-difference-of-two-arrays) |
 | [1556-make-two-arrays-equal-by-reversing-subarrays](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1556-make-two-arrays-equal-by-reversing-subarrays) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1741-sort-array-by-increasing-frequency) |
+| [2766-find-the-prefix-common-array-of-two-arrays](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2766-find-the-prefix-common-array-of-two-arrays) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3621-minimum-operations-to-make-array-values-equal-to-k](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3621-minimum-operations-to-make-array-values-equal-to-k) |
 | [3799-unique-3-digit-even-numbers](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3799-unique-3-digit-even-numbers) |
@@ -219,6 +221,7 @@
 | [0231-power-of-two](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0268-missing-number) |
 | [0861-flipping-an-image](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0861-flipping-an-image) |
+| [2766-find-the-prefix-common-array-of-two-arrays](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2766-find-the-prefix-common-array-of-two-arrays) |
 | [3605-construct-the-minimum-bitwise-array-i](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3605-construct-the-minimum-bitwise-array-i) |
 ## Sorting
 |  |
