@@ -130,6 +130,7 @@
 | [2102-find-the-middle-index-in-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2102-find-the-middle-index-in-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2324-find-triangular-sum-of-an-array) |
+| [2388-replace-elements-in-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2388-replace-elements-in-an-array) |
 | [2551-apply-operations-to-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2551-apply-operations-to-an-array) |
 | [2718-minimum-operations-to-make-all-array-elements-equal](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2718-minimum-operations-to-make-all-array-elements-equal) |
 | [2766-find-the-prefix-common-array-of-two-arrays](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2766-find-the-prefix-common-array-of-two-arrays) |
@@ -167,6 +168,7 @@
 | [1392-find-the-difference-of-two-arrays](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1392-find-the-difference-of-two-arrays) |
 | [1556-make-two-arrays-equal-by-reversing-subarrays](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1556-make-two-arrays-equal-by-reversing-subarrays) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1741-sort-array-by-increasing-frequency) |
+| [2388-replace-elements-in-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2388-replace-elements-in-an-array) |
 | [2766-find-the-prefix-common-array-of-two-arrays](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2766-find-the-prefix-common-array-of-two-arrays) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3621-minimum-operations-to-make-array-values-equal-to-k](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3621-minimum-operations-to-make-array-values-equal-to-k) |
@@ -188,6 +190,7 @@
 | [2058-concatenation-of-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2058-concatenation-of-array) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2361-calculate-digit-sum-of-a-string) |
+| [2388-replace-elements-in-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2388-replace-elements-in-an-array) |
 | [2551-apply-operations-to-an-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/2551-apply-operations-to-an-array) |
 | [3625-stone-removal-game](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3625-stone-removal-game) |
 | [3651-transformed-array](https://github.com/adityaraj9798/DSA-L.CO/tree/master/3651-transformed-array) |
