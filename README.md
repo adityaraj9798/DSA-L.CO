@@ -54,6 +54,7 @@
 ## Database
 |  |
 | ------- |
+| [0610-triangle-judgement](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0610-triangle-judgement) |
 | [0619-biggest-single-number](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0619-biggest-single-number) |
 | [0627-swap-sex-of-employees](https://github.com/adityaraj9798/DSA-L.CO/tree/master/0627-swap-sex-of-employees) |
 | [1155-product-sales-analysis-iii](https://github.com/adityaraj9798/DSA-L.CO/tree/master/1155-product-sales-analysis-iii) |
